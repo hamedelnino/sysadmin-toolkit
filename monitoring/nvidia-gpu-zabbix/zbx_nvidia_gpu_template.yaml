@@ -1,0 +1,96 @@
+zabbix_export:
+  version: '7.0'
+  template_groups:
+    - uuid: e0d232cf0f964321a93b0e866d6fa1c4
+      name: 'Templates/Server hardware'
+  templates:
+    - uuid: 4ad6536f3d434c028a17fdae80543426
+      template: 'NVIDIA GPU by nvidia-smi'
+      name: 'NVIDIA GPU by nvidia-smi'
+      description: |
+        NVIDIA GPU monitoring with nvidia-smi through a Zabbix agent UserParameter.
+        Requires gpu_metrics.ps1 and the UserParameter lines from zabbix_agent2_gpu.conf on the host.
+        Monitors the first GPU (index 0). For more GPUs use the key gpu.metric.idx[<metric>,<index>].
+      groups:
+        - name: 'Templates/Server hardware'
+      items:
+        - uuid: 2d8eeaac7d054369bcc695cafc3c3658
+          name: 'GPU utilization'
+          key: 'gpu.metric[utilization]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: '%'
+          description: 'Core load of the first GPU.'
+          triggers:
+            - uuid: e52243be6ac9433fb1f52fdcd4dededb
+              expression: 'nodata(/NVIDIA GPU by nvidia-smi/gpu.metric[utilization],10m)=1'
+              name: 'GPU metrics are not received (nvidia-smi failed or agent unreachable)'
+              priority: AVERAGE
+        - uuid: 1cb132c908904fda961650ab9a1327eb
+          name: 'GPU temperature'
+          key: 'gpu.metric[temperature]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: '°C'
+          description: 'Temperature of the first GPU.'
+          triggers:
+            - uuid: 30c90f834cfe491fb4a2f1daed2d9557
+              expression: 'avg(/NVIDIA GPU by nvidia-smi/gpu.metric[temperature],5m)>{$GPU.TEMP.HIGH}'
+              name: 'GPU temperature is critical (over {$GPU.TEMP.HIGH} C)'
+              priority: HIGH
+            - uuid: 8683aa66970a4b49a1607b32ece9c254
+              expression: 'avg(/NVIDIA GPU by nvidia-smi/gpu.metric[temperature],5m)>{$GPU.TEMP.WARN}'
+              name: 'GPU temperature is high (over {$GPU.TEMP.WARN} C)'
+              priority: WARNING
+              dependencies:
+                - name: 'GPU temperature is critical (over {$GPU.TEMP.HIGH} C)'
+                  expression: 'avg(/NVIDIA GPU by nvidia-smi/gpu.metric[temperature],5m)>{$GPU.TEMP.HIGH}'
+        - uuid: 37ce0f9768384439a18176a61a5464f2
+          name: 'GPU memory used'
+          key: 'gpu.metric[memory_used]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: '!MiB'
+          description: 'VRAM in use.'
+        - uuid: 9e5e4bdfca2d4dc1b5937a0735f079df
+          name: 'GPU memory total'
+          key: 'gpu.metric[memory_total]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: '!MiB'
+          description: 'Total VRAM.'
+        - uuid: 2623b734534b4db8839217ba8afba0f2
+          name: 'GPU memory used, %'
+          key: 'gpu.metric[memory_percent]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: '%'
+          description: 'VRAM in use, in percent (calculated by the script).'
+          triggers:
+            - uuid: 6e0ca123c2ae447bad0315bd910ee52b
+              expression: 'min(/NVIDIA GPU by nvidia-smi/gpu.metric[memory_percent],5m)>{$GPU.MEM.MAX}'
+              name: 'GPU memory usage is over {$GPU.MEM.MAX}% for 5 minutes'
+              priority: WARNING
+        - uuid: e6445a481da64694854f377dd8a9c09f
+          name: 'GPU power draw'
+          key: 'gpu.metric[power_draw]'
+          delay: 1m
+          history: 14d
+          value_type: FLOAT
+          units: 'W'
+          description: 'Current power draw.'
+      macros:
+        - macro: '{$GPU.TEMP.WARN}'
+          value: '80'
+          description: 'Warning temperature, C'
+        - macro: '{$GPU.TEMP.HIGH}'
+          value: '90'
+          description: 'Critical temperature, C'
+        - macro: '{$GPU.MEM.MAX}'
+          value: '95'
+          description: 'VRAM usage limit, %'
