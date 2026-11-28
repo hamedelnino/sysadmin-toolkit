@@ -12,6 +12,10 @@ Scripts, templates and setup notes from my work as a network and systems adminis
 
 Each folder has its own README with requirements, setup steps, troubleshooting and limitations. The "Status" column repeats what those READMEs say about testing, so nothing is presented as more tested than it is.
 
+## How the scripts were written
+
+The PowerShell scripts (GPU and Veeam) were written with AI assistance and a lot of trial and error. I tested and adjusted them until they worked; each folder's README says exactly what was tested where. The certificate template is the official Zabbix one and was not written by me.
+
 ## Before you use anything
 
 Test on a non-production host first and read the setup notes. The Veeam script needs a Backup Administrator role, which is a strong permission; the README explains how the risk is reduced.
