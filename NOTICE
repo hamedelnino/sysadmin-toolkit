@@ -1,0 +1,13 @@
+This repository is released under the MIT License (see LICENSE), except for the
+third-party material listed below.
+
+monitoring/website-certificate-zabbix/zbx_website_certificate_agent2_template.yaml
+  "Website certificate by Zabbix agent 2" (c) Zabbix SIA.
+  Unmodified copy of the official Zabbix template. Zabbix publishes current
+  versions under the AGPL v3 (https://www.zabbix.com/license). This file is NOT
+  covered by the MIT License of this repository.
+
+monitoring/veeam-zabbix/
+  The original idea (low-level discovery with job.json and a trapper-based
+  template) comes from a public example that was adapted and extended. See the
+  "Credits" note in monitoring/veeam-zabbix/README.md.
