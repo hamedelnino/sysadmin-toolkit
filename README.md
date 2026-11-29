@@ -9,6 +9,7 @@ Scripts, templates and setup notes from my work as a network and systems adminis
 | [`monitoring/website-certificate-zabbix`](monitoring/website-certificate-zabbix) | Zabbix Agent 2 template for TLS certificate expiry and fingerprint changes, with setup notes | Official Zabbix template, unmodified copy. In production |
 | [`monitoring/nvidia-gpu-zabbix`](monitoring/nvidia-gpu-zabbix) | PowerShell script, UserParameters and template for NVIDIA GPU metrics on Windows (`nvidia-smi`) | Script in production. The latest script changes and the template were not yet run on a live server |
 | [`monitoring/veeam-zabbix`](monitoring/veeam-zabbix) | PowerShell script and template for Veeam Backup & Replication job monitoring (`zabbix_sender` and low-level discovery) | Script and logic in production. The updated template was only checked for YAML syntax |
+| [`python/bbb-attendance-export`](python/bbb-attendance-export) | Python scripts that turn a BBB meeting's `events.xml` into an attendance list (CSV) and a list of unique participants | Scripts in production. AI-assisted and tested by me. A synthetic sample is included |
 
 Each folder has its own README with requirements, setup steps, troubleshooting and limitations. The "Status" column repeats what those READMEs say about testing, so nothing is presented as more tested than it is.
 

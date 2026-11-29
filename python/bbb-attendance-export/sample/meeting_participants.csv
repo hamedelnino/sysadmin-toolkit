@@ -1,0 +1,8 @@
+﻿name,role,externalUserId,userId,join_time,leave_time,duration_seconds,status
+Teacher One,MODERATOR,teacher-1,w_t1,2023-11-14T22:13:20.000Z,2023-11-14T23:48:20.000Z,5700,observed_exit
+Student A,VIEWER,student-a,w_a1,2023-11-14T22:15:20.000Z,2023-11-14T23:41:20.000Z,5160,observed_exit
+Student B,VIEWER,student-b,w_b1,2023-11-14T22:16:20.000Z,2023-11-14T23:43:20.000Z,5220,observed_exit
+Student C,VIEWER,student-c,w_c1,2023-11-14T22:17:20.000Z,2023-11-14T22:33:20.000Z,960,observed_exit
+Guest One,VIEWER,gl-guest-abc123,w_g1,2023-11-14T22:18:20.000Z,,,no_exit_event
+Student D,VIEWER,student-d,w_d1,2023-11-14T22:19:20.000Z,2023-11-14T22:53:20.000Z,2040,observed_exit
+Student C,VIEWER,student-c,w_c2,2023-11-14T22:35:20.000Z,2023-11-14T23:45:20.000Z,4200,observed_exit

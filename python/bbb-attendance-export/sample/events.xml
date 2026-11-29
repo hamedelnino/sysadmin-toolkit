@@ -1,0 +1,115 @@
+<?xml version="1.0"?>
+<recording meeting_id="sample-meeting-0001">
+  <event timestamp="0" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>MODERATOR</role>
+    <name>Teacher One</name>
+    <userId>w_t1</userId>
+    <externalUserId>teacher-1</externalUserId>
+    <timestampUTC>1700000000000</timestampUTC>
+    <date>2023-11-14T22:13:20.000Z</date>
+  </event>
+  <event timestamp="120000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student A</name>
+    <userId>w_a1</userId>
+    <externalUserId>student-a</externalUserId>
+    <timestampUTC>1700000120000</timestampUTC>
+    <date>2023-11-14T22:15:20.000Z</date>
+  </event>
+  <event timestamp="180000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student B</name>
+    <userId>w_b1</userId>
+    <externalUserId>student-b</externalUserId>
+    <timestampUTC>1700000180000</timestampUTC>
+    <date>2023-11-14T22:16:20.000Z</date>
+  </event>
+  <event timestamp="180000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student B</name>
+    <userId>w_b1</userId>
+    <externalUserId>student-b</externalUserId>
+    <timestampUTC>1700000180000</timestampUTC>
+    <date>2023-11-14T22:16:20.000Z</date>
+  </event>
+  <event timestamp="240000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student C</name>
+    <userId>w_c1</userId>
+    <externalUserId>student-c</externalUserId>
+    <timestampUTC>1700000240000</timestampUTC>
+    <date>2023-11-14T22:17:20.000Z</date>
+  </event>
+  <event timestamp="300000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Guest One</name>
+    <userId>w_g1</userId>
+    <externalUserId>gl-guest-abc123</externalUserId>
+    <timestampUTC>1700000300000</timestampUTC>
+    <date>2023-11-14T22:18:20.000Z</date>
+  </event>
+  <event timestamp="360000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student D</name>
+    <userId>w_d1</userId>
+    <externalUserId>student-d</externalUserId>
+    <timestampUTC>1700000360000</timestampUTC>
+    <date>2023-11-14T22:19:20.000Z</date>
+  </event>
+  <event timestamp="1200000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>VIEWER</role>
+    <name>Student C</name>
+    <userId>w_c1</userId>
+    <externalUserId>student-c</externalUserId>
+    <timestampUTC>1700001200000</timestampUTC>
+    <date>2023-11-14T22:33:20.000Z</date>
+  </event>
+  <event timestamp="1320000" module="PARTICIPANT" eventname="ParticipantJoinEvent">
+    <role>VIEWER</role>
+    <name>Student C</name>
+    <userId>w_c2</userId>
+    <externalUserId>student-c</externalUserId>
+    <timestampUTC>1700001320000</timestampUTC>
+    <date>2023-11-14T22:35:20.000Z</date>
+  </event>
+  <event timestamp="2400000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>VIEWER</role>
+    <name>Student D</name>
+    <userId>w_d1</userId>
+    <externalUserId>student-d</externalUserId>
+    <timestampUTC>1700002400000</timestampUTC>
+    <date>2023-11-14T22:53:20.000Z</date>
+  </event>
+  <event timestamp="5280000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>VIEWER</role>
+    <name>Student A</name>
+    <userId>w_a1</userId>
+    <externalUserId>student-a</externalUserId>
+    <timestampUTC>1700005280000</timestampUTC>
+    <date>2023-11-14T23:41:20.000Z</date>
+  </event>
+  <event timestamp="5400000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>VIEWER</role>
+    <name>Student B</name>
+    <userId>w_b1</userId>
+    <externalUserId>student-b</externalUserId>
+    <timestampUTC>1700005400000</timestampUTC>
+    <date>2023-11-14T23:43:20.000Z</date>
+  </event>
+  <event timestamp="5520000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>VIEWER</role>
+    <name>Student C</name>
+    <userId>w_c2</userId>
+    <externalUserId>student-c</externalUserId>
+    <timestampUTC>1700005520000</timestampUTC>
+    <date>2023-11-14T23:45:20.000Z</date>
+  </event>
+  <event timestamp="5700000" module="PARTICIPANT" eventname="ParticipantLeftEvent">
+    <role>MODERATOR</role>
+    <name>Teacher One</name>
+    <userId>w_t1</userId>
+    <externalUserId>teacher-1</externalUserId>
+    <timestampUTC>1700005700000</timestampUTC>
+    <date>2023-11-14T23:48:20.000Z</date>
+  </event>
+</recording>

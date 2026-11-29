@@ -1,0 +1,4 @@
+# Attendance lists contain real people's names: never commit them.
+*.csv
+# ...except the synthetic sample outputs
+!sample/*.csv
