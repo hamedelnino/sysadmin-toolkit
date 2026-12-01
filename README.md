@@ -27,4 +27,4 @@ MIT for my own scripts and templates (see [LICENSE](LICENSE)). Third-party mater
 
 ## Author
 
-Seyed Hamed Hosseini · [Portfolio](https://hamedelnino.github.io) · [LinkedIn](https://www.linkedin.com/in/seyed-hamed-hosseini-b5079362)
+Seyed Hamed Hosseini · [Portfolio](https://hamedelnino.github.io) · [LinkedIn](https://www.linkedin.com/in/seyedhamed-hosseini)
